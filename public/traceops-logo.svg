@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%" fill="none">
+  <defs>
+    <linearGradient id="traceGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.03" />
+    </linearGradient>
+    <filter id="traceGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Outer Circular Base -->
+  <circle cx="100" cy="100" r="96" fill="#000000" stroke="rgba(255, 255, 255, 0.25)" stroke-width="2" />
+
+  <!-- Subtle Dashed Orbit Ring -->
+  <circle cx="100" cy="100" r="76" stroke="rgba(255, 255, 255, 0.08)" stroke-width="1.5" stroke-dasharray="4,4" />
+
+  <!-- Agentic Graph Edges -->
+  <path d="M 60 128 L 88 74 L 122 114 L 146 66" stroke="rgba(255, 255, 255, 0.45)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 60 128 L 122 114" stroke="rgba(255, 255, 255, 0.2)" stroke-width="2" stroke-dasharray="4,4" stroke-linecap="round" />
+  <path d="M 88 74 L 146 66" stroke="rgba(255, 255, 255, 0.2)" stroke-width="2" stroke-dasharray="4,4" stroke-linecap="round" />
+
+  <!-- Center Trace Pulse Ring -->
+  <circle cx="100" cy="100" r="46" fill="url(#traceGrad)" stroke="rgba(255, 255, 255, 0.16)" stroke-width="1.5" />
+
+  <!-- Graph Nodes -->
+  <circle cx="60" cy="128" r="8" fill="#000000" stroke="#a1a1aa" stroke-width="2.5" />
+  <circle cx="88" cy="74" r="9" fill="#000000" stroke="#e4e4e7" stroke-width="2.5" />
+  <circle cx="122" cy="114" r="8.5" fill="#000000" stroke="#ffffff" stroke-width="2.5" />
+  <circle cx="146" cy="66" r="10" fill="#ffffff" filter="url(#traceGlow)" />
+
+  <!-- Inner Core Dot in Target Node -->
+  <circle cx="146" cy="66" r="3.5" fill="#000000" />
+</svg>

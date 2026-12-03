@@ -15,6 +15,16 @@ const LANG_COLORS = {
 
 const PROJECTS = [
   {
+    emoji: '/traceops-logo.svg',
+    gradient: 'linear-gradient(135deg, rgba(255, 255, 255, 0.18), rgba(255, 255, 255, 0.04))',
+    title: 'TraceOps',
+    subtitle: 'Hybrid Agentic RAG & Incident Triage Copilot',
+    desc: 'Self-corrective agentic RAG pipeline combining MongoDB Atlas vector + BM25 search with Reciprocal Rank Fusion (RRF), LangGraph grading/routing, and Tavily web search fallback. Streams step-by-step trace events via SSE and handles async document ingestion, deduplication, and caching with Redis and arq workers.',
+    tech: ['FastAPI', 'LangGraph', 'MongoDB Atlas', 'Redis', 'React', 'TypeScript', 'SSE', 'arq', 'Tavily'],
+    live: 'https://trace-ops-mu.vercel.app',
+    code: 'https://github.com/megatron144/TraceOps',
+  },
+  {
     emoji: '/codeaudit-logo.svg',
     gradient: 'linear-gradient(135deg, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0.04))',
     title: 'CodeAudit',
